@@ -35,7 +35,7 @@ and desktop apps.
 ## Open source contributions
 
 <!-- contributions:start -->
-**372 merged pull requests to 237 projects**, sorted by stars.
+**381 merged pull requests to 242 projects**, sorted by stars.
 
 | Project | Stars | Merged pull requests |
 |---|---|---|
@@ -60,7 +60,7 @@ and desktop apps.
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ★ 91k | [fix(monitors): search the article description, which arrives as snippet](https://github.com/koala73/worldmonitor/pull/11106)<br>[fix(monitors): match keywords written in non-Latin scripts](https://github.com/koala73/worldmonitor/pull/10574) |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 91k | [fix(sse): compute the usage guard's request numbers once per stream](https://github.com/cheaper-inference/OmniRoute/pull/20108) |
 
-[217 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
+[222 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
 
 <sub>Updated daily by a GitHub Action. [All my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ab84330808+is%3Amerged+-user%3Ab84330808)</sub>
 <!-- contributions:end -->
