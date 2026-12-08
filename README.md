@@ -35,7 +35,7 @@ and desktop apps.
 ## Open source contributions
 
 <!-- contributions:start -->
-**403 merged pull requests to 252 projects**, sorted by stars.
+**409 merged pull requests to 254 projects**, sorted by stars.
 
 | Project | Stars | Merged pull requests |
 |---|---|---|
@@ -44,9 +44,9 @@ and desktop apps.
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | ★ 191k | [fix(timer): round duration before splitting off minutes](https://github.com/ohmyzsh/ohmyzsh/pull/14246) |
 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | ★ 175k | [Carousel: make the left arrow go to the next slide in RTL](https://github.com/twbs/bootstrap/pull/43264) |
 | [langgenius/dify](https://github.com/langgenius/dify) | ★ 163k | [fix(i18n/zh-Hant): use Taiwan terminology and fix Simplified strings](https://github.com/langgenius/dify/pull/44175) |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | ★ 160k | [i18n: complete zh-TW translation and replace Mainland terms](https://github.com/open-webui/open-webui/pull/32482) |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | ★ 161k | [i18n: complete zh-TW translation and replace Mainland terms](https://github.com/open-webui/open-webui/pull/32482) |
 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | ★ 157k | [Apply -V to messages logged while parsing options](https://github.com/Genymobile/scrcpy/pull/7160) |
-| [github/spec-kit](https://github.com/github/spec-kit) | ★ 154k | [fix(workflows): decode code-page shell output in Python's UTF-8 mode](https://github.com/github/spec-kit/pull/5209) |
+| [github/spec-kit](https://github.com/github/spec-kit) | ★ 155k | [fix(workflows): decode code-page shell output in Python's UTF-8 mode](https://github.com/github/spec-kit/pull/5209) |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | ★ 148k | [perf(video): fill the opaque composite background one row at a time](https://github.com/harry0703/MoneyPrinterTurbo/pull/1841)<br>[perf(video): draw each composite layer only where it covers the frame](https://github.com/harry0703/MoneyPrinterTurbo/pull/1820)<br>[perf(video): composite on an opaque canvas so frames carry no mask](https://github.com/harry0703/MoneyPrinterTurbo/pull/1779) |
 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | ★ 122k | [fix(ui): show ALPN values that are not in the preset list](https://github.com/2dust/v2rayN/pull/10604)<br>[perf: look up ProfileEx items by IndexId instead of scanning the list](https://github.com/2dust/v2rayN/pull/10588)<br>[fix(fmt): keep a ':' in a Naive password through export and import](https://github.com/2dust/v2rayN/pull/10526)<br>[fix(fmt): decode the SIP002 plain-text password only once](https://github.com/2dust/v2rayN/pull/10520)<br>[fix(fmt): default the AnyTLS and Naive port to 443 when the link omits it](https://github.com/2dust/v2rayN/pull/10504)<br>[fix(fmt): import legacy base64 SOCKS links again](https://github.com/2dust/v2rayN/pull/10505) |
 | [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | ★ 114k | [fix(utils): keep the drive prefix of absolute resource paths on Windows](https://github.com/tauri-apps/tauri/pull/16453)<br>[fix(utils): match file extensions case-insensitively in MimeType](https://github.com/tauri-apps/tauri/pull/16447)<br>[fix(utils): don't panic parsing a hex Color with non-ASCII characters](https://github.com/tauri-apps/tauri/pull/16444)<br>[fix(cli): percent-decode request paths in the builtin dev server (fix #12763)](https://github.com/tauri-apps/tauri/pull/16436) |
@@ -60,7 +60,7 @@ and desktop apps.
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 93k | [fix(sse): compute the usage guard's request numbers once per stream](https://github.com/cheaper-inference/OmniRoute/pull/20108) |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ★ 92k | [fix(monitors): search the article description, which arrives as snippet](https://github.com/koala73/worldmonitor/pull/11106)<br>[fix(monitors): match keywords written in non-Latin scripts](https://github.com/koala73/worldmonitor/pull/10574) |
 
-[232 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
+[234 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
 
 <sub>Updated daily by a GitHub Action. [All my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ab84330808+is%3Amerged+-user%3Ab84330808)</sub>
 <!-- contributions:end -->
