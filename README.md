@@ -35,11 +35,11 @@ and desktop apps.
 ## Open source contributions
 
 <!-- contributions:start -->
-**420 merged pull requests to 259 projects**, sorted by stars.
+**423 merged pull requests to 260 projects**, sorted by stars.
 
 | Project | Stars | Merged pull requests |
 |---|---|---|
-| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | ★ 201k | [Fix LinearOperatorInversion.solve with an operator and adjoint=True](https://github.com/tensorflow/tensorflow/pull/129837)<br>[Fix lu_solve, lu_matrix_inverse and lu_reconstruct for batched int64 perm](https://github.com/tensorflow/tensorflow/pull/129963)<br>[Keep is_self_adjoint hint in LinearOperatorScaledIdentity.inverse()](https://github.com/tensorflow/tensorflow/pull/129948)<br>[Fix LinearOperatorPermutation.to_dense/diag_part for int64 perm](https://github.com/tensorflow/tensorflow/pull/129844) |
+| [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | ★ 200k | [Fix LinearOperatorInversion.solve with an operator and adjoint=True](https://github.com/tensorflow/tensorflow/pull/129837)<br>[Fix lu_solve, lu_matrix_inverse and lu_reconstruct for batched int64 perm](https://github.com/tensorflow/tensorflow/pull/129963)<br>[Keep is_self_adjoint hint in LinearOperatorScaledIdentity.inverse()](https://github.com/tensorflow/tensorflow/pull/129948)<br>[Fix LinearOperatorPermutation.to_dense/diag_part for int64 perm](https://github.com/tensorflow/tensorflow/pull/129844) |
 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | ★ 194k | [fix(runtime): match CRLF line endings in edit_file](https://github.com/ultraworkers/claw-code/pull/3387)<br>[fix(runtime): prune heavy directories in grep_search](https://github.com/ultraworkers/claw-code/pull/3388) |
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | ★ 191k | [fix(timer): round duration before splitting off minutes](https://github.com/ohmyzsh/ohmyzsh/pull/14246) |
 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | ★ 175k | [Carousel: make the left arrow go to the next slide in RTL](https://github.com/twbs/bootstrap/pull/43264) |
@@ -60,7 +60,7 @@ and desktop apps.
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ★ 95k | [fix(monitors): search the article description, which arrives as snippet](https://github.com/koala73/worldmonitor/pull/11106)<br>[fix(monitors): match keywords written in non-Latin scripts](https://github.com/koala73/worldmonitor/pull/10574) |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 94k | [fix(sse): compute the usage guard's request numbers once per stream](https://github.com/cheaper-inference/OmniRoute/pull/20108) |
 
-[239 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
+[240 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
 
 <sub>Updated daily by a GitHub Action. [All my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ab84330808+is%3Amerged+-user%3Ab84330808)</sub>
 <!-- contributions:end -->
