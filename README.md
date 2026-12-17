@@ -35,7 +35,7 @@ and desktop apps.
 ## Open source contributions
 
 <!-- contributions:start -->
-**425 merged pull requests to 261 projects**, sorted by stars.
+**427 merged pull requests to 262 projects**, sorted by stars.
 
 | Project | Stars | Merged pull requests |
 |---|---|---|
@@ -55,12 +55,12 @@ and desktop apps.
 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | ★ 101k | [fix(Table): apply defaultSortOrder on grouping columns](https://github.com/ant-design/ant-design/pull/59611) |
 | [mui/material-ui](https://github.com/mui/material-ui) | ★ 99k | [[system] Keep the unit of container query sizes](https://github.com/mui/material-ui/pull/49669)<br>[[system] Keep the alpha of `color()` colors in the color manipulators](https://github.com/mui/material-ui/pull/49637)<br>[[slider] Keep the decimals of a non-integer min when snapping to the step](https://github.com/mui/material-ui/pull/49635)<br>[[system] Fix named container queries](https://github.com/mui/material-ui/pull/49649) |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | ★ 99k | [Ignore `&lt;!--` and `-->` between top-level rules in the CSS parser](https://github.com/tailwindlabs/tailwindcss/pull/20665)<br>[Parse a custom property at the end of the input without a trailing `;`](https://github.com/tailwindlabs/tailwindcss/pull/20653)<br>[Don't treat `!important` inside a declaration value as the important flag](https://github.com/tailwindlabs/tailwindcss/pull/20627) |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | ★ 97k | [fix(core): keep annotated Kotlin functions the grammar misreads as expressions](https://github.com/KnowifyLab/Understand-Anything/pull/782) |
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | ★ 96k | [[Perf] `nvm_ls`: only look for a system node when the pattern can list it](https://github.com/nvm-sh/nvm/pull/3993)<br>[[Fix] `nvm_get_default_packages`: ignore CRLF line endings](https://github.com/nvm-sh/nvm/pull/3979)<br>[[Fix] `nvm_die_on_prefix`: check a nonexistent prefix on Windows](https://github.com/nvm-sh/nvm/pull/3972) |
 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | ★ 96k | [fix(bidi): respect waitForFonts in page.pdf()](https://github.com/puppeteer/puppeteer/pull/15714)<br>[fix(bidi): send the default accuracy in page.setGeolocation()](https://github.com/puppeteer/puppeteer/pull/15704)<br>[fix(cdp): include null and undefined in ConsoleMessage.text()](https://github.com/puppeteer/puppeteer/pull/15693)<br>[fix(bidi): make page.setCacheEnabled() enable the cache by default](https://github.com/puppeteer/puppeteer/pull/15698)<br>[fix(bidi): return domain cookies for the domain itself in page.cookies()](https://github.com/puppeteer/puppeteer/pull/15689) |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ★ 95k | [fix(monitors): search the article description, which arrives as snippet](https://github.com/koala73/worldmonitor/pull/11106)<br>[fix(monitors): match keywords written in non-Latin scripts](https://github.com/koala73/worldmonitor/pull/10574) |
-| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 94k | [fix(sse): compute the usage guard's request numbers once per stream](https://github.com/cheaper-inference/OmniRoute/pull/20108) |
 
-[241 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
+[242 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
 
 <sub>Updated daily by a GitHub Action. [All my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ab84330808+is%3Amerged+-user%3Ab84330808)</sub>
 <!-- contributions:end -->
