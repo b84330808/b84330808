@@ -35,7 +35,7 @@ and desktop apps.
 ## Open source contributions
 
 <!-- contributions:start -->
-**429 merged pull requests to 263 projects**, sorted by stars.
+**430 merged pull requests to 264 projects**, sorted by stars.
 
 | Project | Stars | Merged pull requests |
 |---|---|---|
@@ -45,7 +45,7 @@ and desktop apps.
 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | ★ 175k | [Carousel: make the left arrow go to the next slide in RTL](https://github.com/twbs/bootstrap/pull/43264) |
 | [langgenius/dify](https://github.com/langgenius/dify) | ★ 163k | [fix(i18n/zh-Hant): use Taiwan terminology and fix Simplified strings](https://github.com/langgenius/dify/pull/44175) |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | ★ 161k | [i18n: complete zh-TW translation and replace Mainland terms](https://github.com/open-webui/open-webui/pull/32482) |
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | ★ 158k | [Apply -V to messages logged while parsing options](https://github.com/Genymobile/scrcpy/pull/7160) |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | ★ 159k | [Apply -V to messages logged while parsing options](https://github.com/Genymobile/scrcpy/pull/7160) |
 | [github/spec-kit](https://github.com/github/spec-kit) | ★ 156k | [perf(scripts): skip the per-byte loop in bash json_escape when there is nothing to escape](https://github.com/github/spec-kit/pull/5430)<br>[fix(workflows): decode code-page shell output in Python's UTF-8 mode](https://github.com/github/spec-kit/pull/5209) |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | ★ 150k | [perf(video): fill the opaque composite background one row at a time](https://github.com/harry0703/MoneyPrinterTurbo/pull/1841)<br>[perf(video): draw each composite layer only where it covers the frame](https://github.com/harry0703/MoneyPrinterTurbo/pull/1820)<br>[perf(video): composite on an opaque canvas so frames carry no mask](https://github.com/harry0703/MoneyPrinterTurbo/pull/1779) |
 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | ★ 123k | [fix(ui): show ALPN values that are not in the preset list](https://github.com/2dust/v2rayN/pull/10604)<br>[perf: look up ProfileEx items by IndexId instead of scanning the list](https://github.com/2dust/v2rayN/pull/10588)<br>[fix(fmt): keep a ':' in a Naive password through export and import](https://github.com/2dust/v2rayN/pull/10526)<br>[fix(fmt): decode the SIP002 plain-text password only once](https://github.com/2dust/v2rayN/pull/10520)<br>[fix(fmt): default the AnyTLS and Naive port to 443 when the link omits it](https://github.com/2dust/v2rayN/pull/10504)<br>[fix(fmt): import legacy base64 SOCKS links again](https://github.com/2dust/v2rayN/pull/10505) |
@@ -58,9 +58,9 @@ and desktop apps.
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | ★ 97k | [fix(core): keep annotated Kotlin functions the grammar misreads as expressions](https://github.com/KnowifyLab/Understand-Anything/pull/782) |
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | ★ 96k | [[Perf] `nvm_ls`: only look for a system node when the pattern can list it](https://github.com/nvm-sh/nvm/pull/3993)<br>[[Fix] `nvm_get_default_packages`: ignore CRLF line endings](https://github.com/nvm-sh/nvm/pull/3979)<br>[[Fix] `nvm_die_on_prefix`: check a nonexistent prefix on Windows](https://github.com/nvm-sh/nvm/pull/3972) |
 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | ★ 96k | [fix(bidi): respect waitForFonts in page.pdf()](https://github.com/puppeteer/puppeteer/pull/15714)<br>[fix(bidi): send the default accuracy in page.setGeolocation()](https://github.com/puppeteer/puppeteer/pull/15704)<br>[fix(cdp): include null and undefined in ConsoleMessage.text()](https://github.com/puppeteer/puppeteer/pull/15693)<br>[fix(bidi): make page.setCacheEnabled() enable the cache by default](https://github.com/puppeteer/puppeteer/pull/15698)<br>[fix(bidi): return domain cookies for the domain itself in page.cookies()](https://github.com/puppeteer/puppeteer/pull/15689) |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ★ 95k | [fix(monitors): search the article description, which arrives as snippet](https://github.com/koala73/worldmonitor/pull/11106)<br>[fix(monitors): match keywords written in non-Latin scripts](https://github.com/koala73/worldmonitor/pull/10574) |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ★ 96k | [fix(monitors): search the article description, which arrives as snippet](https://github.com/koala73/worldmonitor/pull/11106)<br>[fix(monitors): match keywords written in non-Latin scripts](https://github.com/koala73/worldmonitor/pull/10574) |
 
-[243 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
+[244 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
 
 <sub>Updated daily by a GitHub Action. [All my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ab84330808+is%3Amerged+-user%3Ab84330808)</sub>
 <!-- contributions:end -->
