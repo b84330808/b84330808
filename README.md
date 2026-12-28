@@ -35,7 +35,7 @@ and desktop apps.
 ## Open source contributions
 
 <!-- contributions:start -->
-**456 merged pull requests to 276 projects**, sorted by stars.
+**458 merged pull requests to 277 projects**, sorted by stars.
 
 | Project | Stars | Merged pull requests |
 |---|---|---|
@@ -60,7 +60,7 @@ and desktop apps.
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | ★ 97k | [[Perf] `nvm_ls`: only look for a system node when the pattern can list it](https://github.com/nvm-sh/nvm/pull/3993)<br>[[Fix] `nvm_get_default_packages`: ignore CRLF line endings](https://github.com/nvm-sh/nvm/pull/3979)<br>[[Fix] `nvm_die_on_prefix`: check a nonexistent prefix on Windows](https://github.com/nvm-sh/nvm/pull/3972) |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ★ 96k | [fix(monitors): search the article description, which arrives as snippet](https://github.com/koala73/worldmonitor/pull/11106)<br>[fix(monitors): match keywords written in non-Latin scripts](https://github.com/koala73/worldmonitor/pull/10574) |
 
-[256 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
+[257 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
 
 <sub>Updated daily by a GitHub Action. [All my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ab84330808+is%3Amerged+-user%3Ab84330808)</sub>
 <!-- contributions:end -->
