@@ -35,7 +35,7 @@ and desktop apps.
 ## Open source contributions
 
 <!-- contributions:start -->
-**466 merged pull requests to 281 projects**, sorted by stars.
+**468 merged pull requests to 283 projects**, sorted by stars.
 
 | Project | Stars | Merged pull requests |
 |---|---|---|
@@ -55,12 +55,12 @@ and desktop apps.
 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | ★ 101k | [fix(Table): apply defaultSortOrder on grouping columns](https://github.com/ant-design/ant-design/pull/59611) |
 | [mui/material-ui](https://github.com/mui/material-ui) | ★ 100k | [[system] Keep the unit of container query sizes](https://github.com/mui/material-ui/pull/49669)<br>[[system] Keep the alpha of `color()` colors in the color manipulators](https://github.com/mui/material-ui/pull/49637)<br>[[slider] Keep the decimals of a non-integer min when snapping to the step](https://github.com/mui/material-ui/pull/49635)<br>[[system] Fix named container queries](https://github.com/mui/material-ui/pull/49649) |
 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | ★ 99k | [Ignore `&lt;!--` and `-->` between top-level rules in the CSS parser](https://github.com/tailwindlabs/tailwindcss/pull/20665)<br>[Parse a custom property at the end of the input without a trailing `;`](https://github.com/tailwindlabs/tailwindcss/pull/20653)<br>[Don't treat `!important` inside a declaration value as the important flag](https://github.com/tailwindlabs/tailwindcss/pull/20627) |
-| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | ★ 99k | [fix(core): keep annotated Kotlin functions the grammar misreads as expressions](https://github.com/KnowifyLab/Understand-Anything/pull/782) |
 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ★ 99k | [fix(api): strip built-in provider alias prefixes from custom model ids](https://github.com/cheaper-inference/OmniRoute/pull/23374)<br>[fix(sse): compute the usage guard's request numbers once per stream](https://github.com/cheaper-inference/OmniRoute/pull/20108) |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | ★ 99k | [fix(core): keep annotated Kotlin functions the grammar misreads as expressions](https://github.com/KnowifyLab/Understand-Anything/pull/782) |
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | ★ 97k | [[Perf] `nvm_ls`: only look for a system node when the pattern can list it](https://github.com/nvm-sh/nvm/pull/3993)<br>[[Fix] `nvm_get_default_packages`: ignore CRLF line endings](https://github.com/nvm-sh/nvm/pull/3979)<br>[[Fix] `nvm_die_on_prefix`: check a nonexistent prefix on Windows](https://github.com/nvm-sh/nvm/pull/3972) |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ★ 97k | [fix(monitors): search the article description, which arrives as snippet](https://github.com/koala73/worldmonitor/pull/11106)<br>[fix(monitors): match keywords written in non-Latin scripts](https://github.com/koala73/worldmonitor/pull/10574) |
 
-[261 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
+[263 more projects in CONTRIBUTIONS.md →](CONTRIBUTIONS.md)
 
 <sub>Updated daily by a GitHub Action. [All my merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ab84330808+is%3Amerged+-user%3Ab84330808)</sub>
 <!-- contributions:end -->
